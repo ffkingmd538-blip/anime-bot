@@ -53,7 +53,8 @@ threading.Thread(target=run_server, daemon=True).start()
 # --- CONFIGURATION ---
 API_ID = 33048137
 API_HASH = "94a4d1f437612096d1a5e5128e46b0d8"
-BOT_TOKEN = "8935859436:AAFAVNKKAYU4PIC7u9W4ZKufji6DuhSpQEA"
+BOT_TOKEN = "8935859436:AAHLiwmj-8x5-U43bVpnJw8638tzGyo1BMs"
+
 CHANNEL_URL = "https://t.me/AsianAnimeZone"
 
 app = Client(
