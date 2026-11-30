@@ -1,3 +1,2 @@
-pyrogram
-motor
+pyrofork
 tgcrypto
